@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>José.A | Ingénierie Logicielle</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cloudflare.com">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header>
+    <nav class="navbar" aria-label="Navigation principale">
+      <div class="logo">José.A<span>.</span></div>
+      <ul class="nav-links">
+        <li><a href="#about">À propos</a></li>
+        <li><a href="#resume">Parcours</a></li>
+        <li><a href="#skills">Compétences</a></li>
+        <li><a href="#projects">Projets</a></li>
+        <li><a href="#vision">Vision</a></li>
+        <li><a href="#contact">Me contacter</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section class="hero">
+      <div class="hero-container">
+        <div class="hero-tagline">Au-delà de l'écran, le code qui façonne notre quotidien.</div>
+        <h1>ADINSI Mahuto José</h1>
+        <h2>Créateur de solutions numériques : Code & Design</h2>
+        <p class="hero-desc">Je construis des architectures robustes et des applications performantes.</p>
+        <div class="hero-buttons">
+          <a href="#projects" class="btn btn-primary">Découvrir mes projets</a>
+          <a href="cv.pdf" download="cv.pdf" class="btn btn-cv">
+            <i class="fa-solid fa-download" aria-hidden="true"></i> Voir mon CV
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION À PROPOS & PROFIL -->
+    <section id="about" class="about">
+      <div class="container">
+        <h2>Profil & Vision</h2>
+        <div class="about-grid">
+          <div class="about-text">
+            <p>Je suis <strong>ADINSI Mahuto José</strong>. Passionné par le développement web et les technologies informatiques, je combine créativité, logique et rigueur afin de concevoir des solutions numériques modernes et efficaces.</p>
+            <p>Mon objectif est de bâtir des systèmes performants et de contribuer au déploiement de solutions digitales innovantes.</p>
+          </div>
+          <!-- Console d'état système -->
+          <div class="system-status-box">
+            <div class="status-header">
+              <span class="status-dot red"></span>
+              <span class="status-dot yellow"></span>
+              <span class="status-dot green"></span>
+              <span class="status-title">system_monitor.sh</span>
+            </div>
+            <div class="status-body">
+              <p class="cmd">sys> Initialisation...</p>
+              <p class="cmd-success">[OK] Déploiement des conteneurs</p>
+              <p class="cmd-success">[OK] Exécution des tests unitaires</p>
+              <p class="cmd-complete">Code compilé avec succès._</p>
+              <div class="system-badge">SYSTÈME PRÊT</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION CHRONOLOGIE (PARCOURS) -->
+    <section id="resume" class="resume">
+      <div class="container">
+        <h2>Mon Parcours</h2>
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-meta">
+              <span class="timeline-date">2026 - Présent</span>
+            </div>
+            <div class="timeline-content">
+              <h3>Licence — Systèmes Informatiques et Logiciels</h3>
+              <span class="timeline-sub">Institut Supérieur de Génie Civil et de Gestion (ISGG)</span>
+              <p>Spécialisation dans l'ingénierie logicielle, l'intégration système et l'analyse de structures de données.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-meta">
+              <span class="timeline-date">2025</span>
+            </div>
+            <div class="timeline-content">
+              <h3>Baccalauréat Scientifique</h3>
+              <span class="timeline-sub">Série D — CEG Fiyégnon, Cotonou</span>
+              <p>Obtention du diplôme. Base scientifique et logique solide appliquée à la programmation algorithmique.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION COMPÉTENCES / RUBAN DÉFILANT -->
+    <section id="skills" class="skills">
+      <div class="ticker-wrap">
+        <div class="ticker">
+          <span class="item">HTML5</span><span class="item">CSS3</span><span class="item">JavaScript</span><span class="item">C#</span><span class="item">PHP</span><span class="item">MySQL</span><span class="item">VS Code</span><span class="item">Cursor</span><span class="item">Optimisation IA</span>
+          <span class="item">HTML5</span><span class="item">CSS3</span><span class="item">JavaScript</span><span class="item">C#</span><span class="item">PHP</span><span class="item">MySQL</span><span class="item">VS Code</span><span class="item">Cursor</span><span class="item">Optimisation IA</span>
+        </div>
+      </div>
+      
+      <div class="container tech-categories">
+        <div class="category-card">
+          <h3>Développement Frontend</h3>
+          <p>HTML5 / CSS3 / JavaScript</p>
+        </div>
+        <div class="category-card">
+          <h3>Ingénierie Backend & Data</h3>
+          <p>C# / PHP / MySQL</p>
+        </div>
+        <div class="category-card">
+          <h3>Environnements & Outils</h3>
+          <p>VS Code / Cursor / Optimisation IA</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION PROJETS -->
+    <section id="projects" class="projects">
+      <div class="container">
+        <h2>Projets Récents</h2>
+        <p class="section-subtitle">Une sélection de travaux académiques démontrant mes compétences techniques.</p>
+        
+        <div class="projects-grid">
+          <!-- Projet 1 : Site de l'école -->
+          <article class="project-card">
+            <div class="project-image-slot" style="background-image: url('isgg.png');">
+              <!-- En option : icône si l'image n'est pas encore présente -->
+              <!-- <i class="fa-solid fa-image" style="font-size: 2rem;"></i> -->
+            </div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span>HTML5</span><span>CSS3</span><span>Algorithmique</span>
+              </div>
+              <h3>Site Web Scolaire — ISGG</h3>
+              <p>Conception et développement complet du site de l'établissement. Intégration des interfaces graphiques, organisation, structuration de contenus complexes et application des notions d’algorithmique.</p>
+              <div class="project-links">
+                <a href="#" class="btn-link"><i class="fa-solid fa-code"></i> Code</a>
+                <a href="#" class="btn-link"><i class="fa-solid fa-eye"></i> Demo</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Projet 2 : En cours -->
+          <article class="project-card pending">
+            <div class="pending-icon">
+              <i class="fa-solid fa-gears fa-spin"></i>
+            </div>
+            <div class="project-image-slot" style="background-image: url('futur.jpg');">
+              <!-- En option : icône si l'image n'est pas encore présente -->
+              <!-- <i class="fa-solid fa-image" style="font-size: 2rem;"></i> -->
+            </div>
+              <h3>En cours d'ingénierie...</h3>
+            <p>Déploiement futur d'architectures applicatives et systèmes.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+   
+
+        <!-- SECTION VISION MISE À JOUR ET UNIQUE -->
+    <section id="vision" class="vision">
+      <div class="container">
+        <div class="vision-header">
+          <p>Ce que la plupart des développeurs recherchent : <span>empiler des fonctionnalités sans tester les limites.</span></p>
+          <h3>Notre exigence : <span class="highlight">Concevoir des architectures évolutives et optimisées.</span></h3>
+        </div>
+        
+        <div class="vision-grid">
+          <div class="vision-step">
+            <div class="step-num">//01</div>
+            <h4>Analyse & Algorithmique</h4>
+            <p>Modélisation rigoureuse des structures de données et des processus métiers avant la moindre ligne de code.</p>
+          </div>
+          <div class="vision-step">
+            <div class="step-num">//02</div>
+            <h4>Ingénierie Propre</h4>
+            <p>Écriture d'un code C# et PHP parfaitement structuré, lisible et hautement standardisé pour être facilement maintenable.</p>
+          </div>
+          <div class="vision-step">
+            <div class="step-num">//03</div>
+            <h4>Intégration Intelligente</h4>
+            <p>Exploitation des environnements modernes et de l'optimisation par IA pour maximiser la vitesse et la sécurité applicative.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- SECTION CONTACT -->
+    <section id="contact" class="contact">
+      <div class="container">
+        <h2>Me Contacter</h2>
+        <p class="section-subtitle">Une opportunité, un projet ou une question ? Connectez-vous instantanément à mon réseau.</p>
+        
+        <div class="social-buttons-grid">
+          <!-- BOUTON EMAIL -->
+          <a href="mailto:j2smht@gmail.com" class="social-box-btn email-btn" target="_blank" rel="noopener noreferrer">
+            <div class="social-icon-wrap"><i class="fa-solid fa-envelope"></i></div>
+            <div class="social-info">
+              <h3>Email officiel</h3>
+              <p>j2smht@gmail.com</p>
+            </div>
+            <span class="social-action-tag">Envoyer un message <i class="fa-solid fa-arrow-right"></i></span>
+          </a>
+
+          <!-- BOUTON WHATSAPP -->
+          <a href="https://wa.me" class="social-box-btn whatsapp-btn" target="_blank" rel="noopener noreferrer">
+            <div class="social-icon-wrap"><i class="fa-brands fa-whatsapp"></i></div>
+            <div class="social-info">
+              <h3>WhatsApp Pro</h3>
+              <p>+229 01 93 34 63 00</p>
+            </div>
+            <span class="social-action-tag">Discuter en direct <i class="fa-solid fa-arrow-right"></i></span>
+          </a>
+
+          <!-- BOUTON LINKEDIN -->
+          <a href="https://linkedin.com" class="social-box-btn linkedin-btn" target="_blank" rel="noopener noreferrer">
+            <div class="social-icon-wrap"><i class="fa-brands fa-linkedin-in"></i></div>
+            <div class="social-info">
+              <h3>LinkedIn</h3>
+              <p>José ADINSI</p>
+            </div>
+            <span class="social-action-tag">Voir le profil <i class="fa-solid fa-arrow-right"></i></span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-brand">
+        <h3>José.A<span>.</span></h3>
+        <p>Ingénierie logicielle et conception de systèmes d'information robustes.</p>
+        <span class="system-active"><i class="fa-solid fa-circle"></i> Système Opérationnel</span>
+      </div>
+      <div class="footer-nav">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="#about">À propos</a></li>
+          <li><a href="#resume">Parcours</a></li>
+          <li><a href="#projects">Projets</a></li>
+        </ul>
+      </div>
+      <div class="footer-socials">
+        <h4>Réseau</h4>
+        <ul>
+          <li><a href="mailto:j2smht@gmail.com"><i class="fa-solid fa-envelope"></i> Email</a></li>
+          <li><a href="https://wa.me"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a></li>
+          <li><a href="https://linkedin.com"><i class="fa-brands fa-linkedin"></i> LinkedIn</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 ADINSI Mahuto José. Tous droits réservés.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
